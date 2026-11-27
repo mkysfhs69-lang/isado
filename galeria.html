@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Galería | Iglesia de Santo Domingo, Tunja</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;700&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+<a class="saltar" href="#contenido">Saltar al contenido</a>
+<header class="cabecera">
+<div class="franja"><a href="index.html">Santo Domingo de Tunja</a><span>Proyecto académico</span></div>
+<div class="barra">
+<a class="marca" href="index.html"><span class="cruz" aria-hidden="true">✝</span><span>Iglesia de<br>Santo Domingo</span></a>
+<button class="menu-boton" type="button" aria-expanded="false" aria-controls="menu" aria-label="Abrir menú"><span></span><span></span><span></span></button>
+<nav id="menu" class="menu" aria-label="Principal"><ul><li><a href="index.html">Inicio</a></li><li><a href="iglesia.html">La iglesia</a></li><li><a href="patrimonio.html">Patrimonio</a></li><li><a href="galeria.html" aria-current="page">Galería</a></li><li><a href="actualidad.html">Actualidad</a></li><li><a href="visita.html">Visita y contacto</a></li><li><a href="museo-virtual.html">Museo virtual</a></li></ul></nav>
+</div>
+</header>
+<main id="contenido">
+
+<section class="seccion">
+<h1 class="titulo">Galería</h1>
+<p class="lectura">Toque o haga clic en una imagen para ampliarla.</p>
+<ul class="galeria"><li><button class="marco" type="button" data-src="img/fachada.svg" data-desc="Vista exterior del templo."><img src="img/fachada.svg" alt="Fachada del templo" width="1200" height="800" loading="lazy"><span class="pie-foto">Vista exterior del templo.<small>Crédito: ilustración del proyecto</small></span></button></li><li><button class="marco" type="button" data-src="img/rosario.svg" data-desc="Interior de la Capilla del Rosario."><img src="img/rosario.svg" alt="Capilla del Rosario" width="1200" height="800" loading="lazy"><span class="pie-foto">Interior de la Capilla del Rosario.<small>Crédito: ilustración del proyecto</small></span></button></li><li><button class="marco" type="button" data-src="img/techumbre.svg" data-desc="Techumbre de madera."><img src="img/techumbre.svg" alt="Techumbre del templo" width="1200" height="800" loading="lazy"><span class="pie-foto">Techumbre de madera.<small>Crédito: ilustración del proyecto</small></span></button></li><li><button class="marco" type="button" data-src="img/martires.svg" data-desc="Retratos de la serie de mártires."><img src="img/martires.svg" alt="Retratos de mártires dominicos" width="1200" height="800" loading="lazy"><span class="pie-foto">Retratos de la serie de mártires.<small>Crédito: ilustración del proyecto</small></span></button></li><li><button class="marco" type="button" data-src="img/altar.svg" data-desc="Zona del presbiterio."><img src="img/altar.svg" alt="Presbiterio" width="1200" height="800" loading="lazy"><span class="pie-foto">Zona del presbiterio.<small>Crédito: ilustración del proyecto</small></span></button></li><li><button class="marco" type="button" data-src="img/claustro.svg" data-desc="Galería del claustro."><img src="img/claustro.svg" alt="Claustro del convento" width="1200" height="800" loading="lazy"><span class="pie-foto">Galería del claustro.<small>Crédito: ilustración del proyecto</small></span></button></li><li><button class="marco" type="button" data-src="img/plaza.svg" data-desc="Calles del centro histórico."><img src="img/plaza.svg" alt="Centro histórico de Tunja" width="1200" height="800" loading="lazy"><span class="pie-foto">Calles del centro histórico.<small>Crédito: ilustración del proyecto</small></span></button></li><li><button class="marco" type="button" data-src="img/mural.svg" data-desc="Detalle de pintura mural."><img src="img/mural.svg" alt="Pintura mural" width="1200" height="800" loading="lazy"><span class="pie-foto">Detalle de pintura mural.<small>Crédito: ilustración del proyecto</small></span></button></li></ul>
+<p><a class="enlace" href="index.html">Volver al inicio</a></p>
+</section>
+<div class="visor" id="visor" role="dialog" aria-modal="true" aria-label="Imagen ampliada" hidden>
+<figure><img id="visor-img" src="" alt=""><figcaption id="visor-desc"></figcaption></figure>
+<button class="cerrar" id="visor-cerrar" type="button" aria-label="Cerrar imagen">Cerrar</button>
+</div>
+</main>
+<footer class="pie">
+<div class="pie-grid">
+<div><h2>Iglesia de Santo Domingo, Tunja</h2><p>Sitio web académico sobre el templo dominico del centro histórico de Tunja, Boyacá, Colombia.</p></div>
+<nav aria-label="Pie de página"><h2>Navegación</h2><ul><li><a href="index.html">Inicio</a></li><li><a href="iglesia.html">La iglesia</a></li><li><a href="patrimonio.html">Patrimonio</a></li><li><a href="galeria.html">Galería</a></li><li><a href="actualidad.html">Actualidad</a></li><li><a href="visita.html">Visita y contacto</a></li><li><a href="museo-virtual.html">Museo virtual</a></li></ul></nav>
+<div><h2>Visita</h2><p>Centro histórico de Tunja, Boyacá.</p><p><a href="visita.html">Cómo llegar y contacto</a></p></div>
+<div><h2>Créditos</h2><p>Proyecto integrador de Diseño Web, Ingeniería de Sistemas, Universidad Santo Tomás, sede Tunja.</p><p>Ilustraciones del proyecto. El diseño toma como referencia la organización de la página de la Santa Sede, sin usar sus textos ni sus imágenes.</p></div>
+</div>
+</footer>
+<script src="js/menu.js"></script>
+<script src="js/galeria.js"></script>
+</body>
+</html>

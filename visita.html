@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Visita y contacto | Iglesia de Santo Domingo, Tunja</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;700&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+<a class="saltar" href="#contenido">Saltar al contenido</a>
+<header class="cabecera">
+<div class="franja"><a href="index.html">Santo Domingo de Tunja</a><span>Proyecto académico</span></div>
+<div class="barra">
+<a class="marca" href="index.html"><span class="cruz" aria-hidden="true">✝</span><span>Iglesia de<br>Santo Domingo</span></a>
+<button class="menu-boton" type="button" aria-expanded="false" aria-controls="menu" aria-label="Abrir menú"><span></span><span></span><span></span></button>
+<nav id="menu" class="menu" aria-label="Principal"><ul><li><a href="index.html">Inicio</a></li><li><a href="iglesia.html">La iglesia</a></li><li><a href="patrimonio.html">Patrimonio</a></li><li><a href="galeria.html">Galería</a></li><li><a href="actualidad.html">Actualidad</a></li><li><a href="visita.html" aria-current="page">Visita y contacto</a></li><li><a href="museo-virtual.html">Museo virtual</a></li></ul></nav>
+</div>
+</header>
+<main id="contenido">
+
+<section class="seccion">
+<h1 class="titulo">Visita y contacto</h1>
+<div class="dos">
+<div class="placa">
+<h2>Cómo llegar</h2>
+<p>El templo está en el centro histórico de Tunja, Boyacá, a pocas cuadras de la Plaza de Bolívar. Desde la plaza se llega caminando por las calles del centro.</p>
+<p>Los horarios de visita no se publican en este sitio porque aún no hay una fuente oficial confirmada. Consulte directamente con la parroquia.</p>
+</div>
+<form id="consulta" class="formulario" novalidate>
+<h2>Enviar una consulta</h2>
+<label for="nombre">Nombre</label>
+<input id="nombre" name="nombre" type="text" autocomplete="name" required>
+<p class="error" id="e-nombre" role="alert"></p>
+<label for="correo">Correo electrónico</label>
+<input id="correo" name="correo" type="email" autocomplete="email" required>
+<p class="error" id="e-correo" role="alert"></p>
+<label for="mensaje">Mensaje</label>
+<textarea id="mensaje" name="mensaje" rows="5" required></textarea>
+<p class="error" id="e-mensaje" role="alert"></p>
+<button class="boton" type="submit">Enviar consulta</button>
+<p class="ok" id="ok" role="status"></p>
+</form>
+</div>
+<p><a class="enlace" href="index.html">Volver al inicio</a></p>
+</section>
+</main>
+<footer class="pie">
+<div class="pie-grid">
+<div><h2>Iglesia de Santo Domingo, Tunja</h2><p>Sitio web académico sobre el templo dominico del centro histórico de Tunja, Boyacá, Colombia.</p></div>
+<nav aria-label="Pie de página"><h2>Navegación</h2><ul><li><a href="index.html">Inicio</a></li><li><a href="iglesia.html">La iglesia</a></li><li><a href="patrimonio.html">Patrimonio</a></li><li><a href="galeria.html">Galería</a></li><li><a href="actualidad.html">Actualidad</a></li><li><a href="visita.html">Visita y contacto</a></li><li><a href="museo-virtual.html">Museo virtual</a></li></ul></nav>
+<div><h2>Visita</h2><p>Centro histórico de Tunja, Boyacá.</p><p><a href="visita.html">Cómo llegar y contacto</a></p></div>
+<div><h2>Créditos</h2><p>Proyecto integrador de Diseño Web, Ingeniería de Sistemas, Universidad Santo Tomás, sede Tunja.</p><p>Ilustraciones del proyecto. El diseño toma como referencia la organización de la página de la Santa Sede, sin usar sus textos ni sus imágenes.</p></div>
+</div>
+</footer>
+<script src="js/menu.js"></script>
+<script src="js/formulario.js"></script>
+</body>
+</html>
